@@ -1,0 +1,1 @@
+export const summary = `Software Engineer with 2 years of experience in developing web applications, enhancing performance, and optimizing backend systems for efficiency.`
